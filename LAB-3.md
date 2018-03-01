@@ -4,9 +4,9 @@
 
 ## Team Members
 
-Shreyaa Sridhar - 21
-
 Khushbu Kolhe - 9 
+
+Shreyaa Sridhar - 21
 
 ## Objective 
 
@@ -179,10 +179,9 @@ https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignme
 
 ## Contribution 
 
-Shreyaa Sridhar (21) - 50 %
-
 Khushbu Kolhe (9) - 50%
 
+Shreyaa Sridhar (21) - 50 %
 
 ## References 
 
