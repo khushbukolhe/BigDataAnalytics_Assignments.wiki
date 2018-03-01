@@ -189,7 +189,7 @@ https://www.clarifai.com/developer/
 
 https://spark.apache.org/docs/1.5.1/mllib-naive-bayes.html
 
-hhtps://spark.apache.org/docs/1.5.1/mllib-random-forest.html
+https://spark.apache.org/docs/1.5.1/mllib-ensembles.html
 
 https://spark.apache.org/docs/1.5.1/mllib-decision-tree.html
 
