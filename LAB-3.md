@@ -172,7 +172,7 @@ https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignme
 
 ### Image Classification / Object Detection using Clarifai API - Android Application
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB3/Source%20Code/ClarifaiAPI
+https://github.com/khushbukolhe/BigDataAnalytics_Assignments/tree/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Source
 
 ### Image Classification / Object Detection using Spark API - Android Application
 
