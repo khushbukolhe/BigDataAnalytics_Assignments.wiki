@@ -141,10 +141,7 @@ Based on our dataset, we have received an accuracy of 66% for Naive Bayes Model 
 
 Here I have developed an android application, which predicts the image using Clarifai API. 
 
-**Source Code for Clarifai Client connection**
-
-**Screenshots of Clarifai prediction**
-
+(IMG1)![https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB3/Source%20Code/ObjectDetectionAndClarificationUsingClarify/Documentation/PredictionFirstPage.png]
 ### Android Application for Image Classification / Object Detection using Spark API
 
 ## Configuration 
