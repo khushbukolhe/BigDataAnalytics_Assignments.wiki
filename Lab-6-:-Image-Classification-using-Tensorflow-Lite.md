@@ -30,8 +30,11 @@ TensorFlow Lite is TensorFlow's lightweight solution for mobile and embedded dev
 
 ## Steps Involved
 
+### Task 1: TensorFlow Server REST API & Web Client
 
-### Task 1:  Image Classification using Tensorflow Lite
+
+
+### Task 2:  Image Classification using Tensorflow Lite
 
 For this task we have considerd various labels to keep the app generic. Following is the image of labels.txt.
 
