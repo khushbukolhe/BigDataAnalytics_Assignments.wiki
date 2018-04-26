@@ -6,7 +6,7 @@
 
 Khushbu Kolhe - 9
 
-Shreya Shridhar -21
+Shreyaa Sridhar -21
 
 
 ## Objective 
@@ -72,6 +72,7 @@ Using Tensorflow
 5) The image of wall clock is predicted as 90% as wall clock.
 
 Using TensorFlow Server REST API & Web Client
+
 I was able to find tutorials for tensorflow rest api but I am not able to launch on android.
 
 ## Configuration 
