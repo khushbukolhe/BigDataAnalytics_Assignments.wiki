@@ -26,9 +26,12 @@ Create the Following Android Applications:
 
 TensorFlow is an open source software library for numerical computation using data flow graphs. Nodes in the graph represent mathematical operations, while the graph edges represent the multidimensional data arrays (tensors) communicated between them. The flexible architecture allows you to deploy computation to one or more CPUs or GPUs in a desktop, server, or mobile device with a single API. TensorFlow was originally developed by researchers and engineers working on the Google Brain Team within Google's Machine Intelligence research organization for the purposes of conducting machine learning and deep neural networks research, but the system is general enough to be applicable in a wide variety of other domains as well.
 
+## TensorFlow Lite
+
+TensorFlow Lite is TensorFlow's lightweight solution for mobile and embedded devices.It enables low-latency inference of on-device machine learning models with a small binary size and fast performance supporting hardware acceleration.TensorFlow Lite uses many techniques for achieving low latency like optimizing the kernels for specific mobile apps, pre-fused activations, quantized kernels that allow smaller and faster (fixed-point math) models, and in the future, leverage specialized machine learning hardware to get the best possible performance for a particular model on a particular device.
+
 ## Steps Involved
 
-In this assignment, we have considered 5 image categories of our project dataset - **donut , dumplings, sushi, french fries and hotdogs.** 
 
 ### Task 1 :  Image Classification using Tensorflow Lite
 
@@ -62,33 +65,22 @@ Auto fit code.
 <img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/tensorflowlite/IMG-6862.JPG">
 
 
-
 ## Configuration 
 
 * PyCharm  
 
-* Tensorflow using Anaconda 3
+* Tensorflow 
 
 * Python 3.6
 
-
-
 ## Source Code
 
-### CNN Model
+### Tensorflow Lite
 
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB5/Source%20Code/CNN/MNIST_CNN
+https://github.com/khushbukolhe/BigDataAnalytics_Assignments/tree/master/LAB6/Source%20Code/TensorflowLite-master
 
-### Inception Model
-
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB5/Source%20Code/Inception
-
-### Flask Web Application
-
-https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LAB5/Source%20Code/flask
 
 ## Contribution 
-
 
 Shreyaa Sridhar (21) - 50 %
 
