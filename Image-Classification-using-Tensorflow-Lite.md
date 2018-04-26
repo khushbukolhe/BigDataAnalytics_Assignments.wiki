@@ -35,7 +35,7 @@ TensorFlow Lite is TensorFlow's lightweight solution for mobile and embedded dev
 
 ### Task 1:  Image Classification using Tensorflow Lite
 
-For this task we have consider various labels to keep the app generic. Following is the image of labels.txt.
+For this task we have considerd various labels to keep the app generic. Following is the image of labels.txt.
 
 <img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/tensorflowlite/labels.png">
 
