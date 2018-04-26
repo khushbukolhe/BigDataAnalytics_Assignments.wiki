@@ -33,9 +33,9 @@ TensorFlow Lite is TensorFlow's lightweight solution for mobile and embedded dev
 ## Steps Involved
 
 
-### Task 1 :  Image Classification using Tensorflow Lite
+### Task 1:  Image Classification using Tensorflow Lite
 
-For thiis task we have consider various labels to keep the app generic. Following is the image of labels.txt.
+For this task we have consider various labels to keep the app generic. Following is the image of labels.txt.
 
 <img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/tensorflowlite/labels.png">
 
@@ -73,6 +73,9 @@ Using Tensorflow
 4) The image of computer keyboard is predicted as 39% as computer keyboard.
 5) The image of wall clock is predicted as 90% as wall clock.
 
+Using TensorFlow Server REST API & Web Client
+I was able to find tutorials for tensorflow rest api but I am not able to launch on android.
+
 ## Configuration 
 
 * PyCharm  
@@ -90,19 +93,17 @@ https://github.com/khushbukolhe/BigDataAnalytics_Assignments/tree/master/LAB6/So
 
 ## Contribution 
 
-Shreyaa Sridhar (21) - 50 %
-
 Khushbu Kolhe (9) - 50%
 
+Shreyaa Sridhar (21) - 50 %
 
 ## References 
 
-https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format
+https://github.com/lizhangqu/TensorflowLite
 
-https://www.tensorflow.org/tutorials/image_recognition
+https://android.jlelse.eu/handmade-backend-for-android-app-using-python-flask-framework-b173ba2bb3aa
 
-https://www.tensorflow.org/tutorials/image_retraining
+https://stackoverflow.com/questions/20257266/how-to-access-localhost-from-a-genymotion-android-emulator
 
-https://becominghuman.ai/transfer-learning-retraining-inception-v3-for-custom-image-classification-2820f653c557
 
 
