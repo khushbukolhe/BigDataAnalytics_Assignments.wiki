@@ -4,20 +4,20 @@
 
 ## Team Members
 
-Shreyaa Sridhar - 21
+Khushbu Kolhe - 9
 
-Khushbu Kolhe - 9 
+Shreya Shridhar -21
 
 
 ## Objective 
 
-To write a TensorFlow program for the following Task. 
+Create the Following Android Applications:
 
-1. Use CNN for your project dataset
+1. Image classification (fuzzy) and object detection through the Spark API(the same as Lab 3 assignment)
 
-2. Use Inception Model on your dataset
+2. TensorFlow Server REST API & Web Client
 
-3. Use FLASK for creating Web Application for your dataset
+3. Image Classification using Tensorflow Lite
 
 
 ## Features 
@@ -26,58 +26,15 @@ To write a TensorFlow program for the following Task.
 
 TensorFlow is an open source software library for numerical computation using data flow graphs. Nodes in the graph represent mathematical operations, while the graph edges represent the multidimensional data arrays (tensors) communicated between them. The flexible architecture allows you to deploy computation to one or more CPUs or GPUs in a desktop, server, or mobile device with a single API. TensorFlow was originally developed by researchers and engineers working on the Google Brain Team within Google's Machine Intelligence research organization for the purposes of conducting machine learning and deep neural networks research, but the system is general enough to be applicable in a wide variety of other domains as well.
 
-### MNIST Classification
-
-MNIST is a simple computer vision dataset. It consists of images of handwritten digits like these:
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/5041.JPG">
-
-It also includes labels for each image, telling us which digit it is. For example, the labels for the above images are 5, 0, 4, and 1.
-
-The MNIST data is hosted on Yann LeCun's website. If you are copying and pasting in the code from this tutorial, start here with these two lines of code which will download and read in the data automatically:
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/code.JPG">
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/image.JPG">
-
-Each image in MNIST has a corresponding label, a number between 0 and 9 representing the digit drawn in the image.
-
-### Convolutional Neural Network 
-
-In machine learning, a convolutional neural network (CNN, or ConvNet) is a type of feed-forward artificial neural network in which the connectivity pattern between its neurons is inspired by the organization of the animal visual cortex. Individual cortical neurons respond to stimuli in a restricted region of space known as the receptive field. The receptive fields of different neurons partially overlap such that they tile the visual field. The response of an individual neuron to stimuli within its receptive field can be approximated mathematically by a convolution operation.Convolutional networks were inspired by biological processes and are variations of multilayer perceptrons designed to use minimal amounts of preprocessing.They have wide applications in image and video recognition, recommender systems and natural language processing.
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/cnn.JPG">
-
-### AdamOptimizer
-
-The Adam optimization algorithm is an extension to stochastic gradient descent that has recently seen broader adoption for deep learning applications in computer vision and natural language processing.A learning rate is maintained for each network weight (parameter) and separately adapted as learning unfolds.
-
-
-### Inception-V3
-
-Inception-v3 is trained for the ImageNet Large Visual Recognition Challenge using the data from 2012. This is a standard task in computer vision, where models try to classify entire images into 1000 classes.
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/inceptionV3.png">
-
-
-### GoogleNet Inception
-
-Inception layers are repeated many times, leading to a 22-layer deep model in the case of the GoogLeNet model.
-GoogLeNet architecture with nine inception modules is
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/googleNet.png">
-
-
-
 ## Steps Involved
 
 In this assignment, we have considered 5 image categories of our project dataset - **donut , dumplings, sushi, french fries and hotdogs.** 
 
-### Task 1 : CNN Model for our project dataset
+### Task 1 :  Image Classification using Tensorflow Lite
 
-For this task we ran the following code with Adam Optimizer. Which gave better accuracy than other optimizers. 
+For thiis task we have consider various labels to keep the app generic 
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.48.49%20PM.png">
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/tensorflowlite/labels.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB5/Documentation/CNN/Screen%20Shot%202018-04-05%20at%202.49.06%20PM.png">
 
