@@ -64,6 +64,14 @@ Auto fit code.
 
 <img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/tensorflowlite/IMG-6862.JPG">
 
+## Compare the results from the above three methods
+
+Using Tensorflow
+1) The image of water jug is predicted as 95% as water jug.
+2) The image of laptop is predicted as 90% as laptop.
+3) The image of remote control is predicted as 85% as remote control.
+4) The image of computer keyboard is predicted as 39% as computer keyboard.
+5) The image of wall clock is predicted as 90% as wall clock.
 
 ## Configuration 
 
