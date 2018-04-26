@@ -13,11 +13,9 @@ Shreya Shridhar -21
 
 Create the Following Android Applications:
 
-1. Image classification (fuzzy) and object detection through the Spark API(the same as Lab 3 assignment)
+1. TensorFlow Server REST API & Web Client
 
-2. TensorFlow Server REST API & Web Client
-
-3. Image Classification using Tensorflow Lite
+2. Image Classification using Tensorflow Lite
 
 
 ## Features 
