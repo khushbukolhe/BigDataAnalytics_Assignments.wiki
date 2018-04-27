@@ -36,8 +36,14 @@ For this task we connect our Tensorflow application with android using Flask.
 
 Code Snippet for label_image.py
 
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/label_imagecode1.JPG">
 
-Create a simple android application, to connect to the tensorflow server and make prediction. Code used for application 
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/label_imagecode2.JPG">
+
+
+Create a simple android application, to connect to the tensorflow server and make prediction. Code used for application to connect to my system using ip address
+
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/ip%20connect.JPG">
 
 
 Output generated 
@@ -48,7 +54,7 @@ Output generated
 
 <img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/predict1.JPG">
 
- 
+Accuracy for caesar salad is 40.3%.
 
 ### Task 2:  Image Classification using Tensorflow Lite
 
