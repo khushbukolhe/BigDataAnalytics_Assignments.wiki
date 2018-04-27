@@ -32,7 +32,23 @@ TensorFlow Lite is TensorFlow's lightweight solution for mobile and embedded dev
 
 ### Task 1: TensorFlow Server REST API & Web Client
 
+For this task we connect our Tensorflow application with android using Flask.
 
+Code Snippet for label_image.py
+
+
+Create a simple android application, to connect to the tensorflow server and make prediction. Code used for application 
+
+
+Output generated 
+
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/UI.JPG">
+
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/prdiction.JPG">
+
+<img src="https://github.com/khushbukolhe/BigDataAnalytics_Assignments/blob/master/LAB6/Documentation/Flask/predict1.JPG">
+
+ 
 
 ### Task 2:  Image Classification using Tensorflow Lite
 
